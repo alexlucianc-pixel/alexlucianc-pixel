@@ -48,3 +48,7 @@ The public repository contains the business-logic core in Python (`radar.py`, `m
 ---
 
 *Open to conversations about data engineering, applied AI and intelligent automation — especially where they meet real business problems.*
+
+## License
+
+© 2026 Alexandru Lucian Cretu Zenovei. All rights reserved. This repository is published for review and portfolio purposes only: no licence is granted to copy, modify, distribute or use it commercially without prior written permission. See [LICENSE](LICENSE).
