@@ -4,7 +4,7 @@
 
 ### Data Engineer | Applied AI | Intelligent Automation
 
-📍 Madrid, Spain
+📍 Madrid, Spain · 💼 LinkedIn: [Alexandru Lucian Cretu](https://www.linkedin.com/in/alexandru-lucian-cretu-b2a750176)
 
 I build data systems and applied-AI products that turn messy, manual processes into reliable automated workflows — with people in the loop where judgment matters.
 
@@ -25,6 +25,7 @@ A production service that helps Spanish SMEs find and apply for public grants: i
 
 - 🌐 Website: [SubvenciónYa](https://subvencionya.pages.dev/)
 - 📸 Instagram: [@subvencionya](https://www.instagram.com/subvencionya/)
+- 💼 LinkedIn: [Alexandru Lucian Cretu](https://www.linkedin.com/in/alexandru-lucian-cretu-b2a750176)
 - 🏗️ Architecture: [ARQUITECTURA.md](https://github.com/alexlucianc-pixel/subvencionya-ia/blob/main/ARQUITECTURA.md) · 🎬 Technical demo: [DEMO.md](https://github.com/alexlucianc-pixel/subvencionya-ia/blob/main/DEMO.md)
 
 The public repository contains the business-logic core in Python (`radar.py`, `memoria.py`), the reference architecture and automated tests. Client data and credentials never live in public code.
