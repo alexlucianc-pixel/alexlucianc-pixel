@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi, I'm Alex 👋
 
-<!--
-**alexlucianc-pixel/alexlucianc-pixel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Engineer | Applied AI | Intelligent Automation
 
-Here are some ideas to get you started:
+📍 Madrid, Spain
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build data systems and applied-AI products that turn messy, manual processes into reliable automated workflows — with people in the loop where judgment matters.
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Applied AI](https://img.shields.io/badge/Applied_AI-7C3AED) ![Automation](https://img.shields.io/badge/Intelligent_Automation-0EA5E9) ![Madrid](https://img.shields.io/badge/Madrid-Spain-16A34A)
+
+## What I work on
+
+- **Data engineering:** structured data models, pipelines and rules that can be tested and trusted.
+- **Applied AI:** AI agents that analyse documents, assess fit and draft content — always with human review before anything is submitted.
+- **Intelligent automation:** monitoring, matching, notifications and deadline control that run continuously instead of relying on manual follow-up.
+- **Product thinking:** start from a real problem, a clear customer and a simple business model, then ship and iterate.
+
+## Featured project
+
+### [SubvenciónYa — AI for SME grants](https://github.com/alexlucianc-pixel/subvencionya-ia)
+
+A production service that helps Spanish SMEs find and apply for public grants: it monitors official calls, matches requirements against each company's profile, prepares the application memory with AI and human review, and tracks deadlines and official requests. Success-only pricing: 10% of the grant awarded.
+
+- 🌐 Website: [SubvenciónYa](https://muse.ai/s/pagina-web-de-servicios-xvz7sixnxrxkwxqxh/VvL2FDv_ZmhTF0cwkBT9eq_2Crgc4sITWZsCcZM73xE)
+- 📸 Instagram: [@subvencionya](https://www.instagram.com/subvencionya/)
+- 🏗️ Architecture: [ARQUITECTURA.md](https://github.com/alexlucianc-pixel/subvencionya-ia/blob/main/ARQUITECTURA.md) · 🎬 Technical demo: [DEMO.md](https://github.com/alexlucianc-pixel/subvencionya-ia/blob/main/DEMO.md)
+
+The public repository contains the business-logic core in Python (`radar.py`, `memoria.py`), the reference architecture and automated tests. Client data and credentials never live in public code.
+
+## How I work
+
+- **Real problems first:** no technology for its own sake; every automation has to save time or unlock revenue.
+- **Human in the loop:** AI drafts and analyses, people decide and sign.
+- **Verifiable by default:** clean, commented code, automated tests and honest metrics — no invented numbers.
+- **Ship, measure, iterate:** small releases, feedback from real usage, then scale what works.
+
+## Tech stack
+
+- **Languages & data:** Python, structured data modelling, data pipelines
+- **AI:** AI agents, document analysis, assisted drafting with human review
+- **Automation:** scheduled monitoring, rule-based matching, email notifications and deadline tracking
+- **Web & product:** public website, intake forms, private client dashboard
+- **Engineering:** Git & GitHub, pytest, Markdown documentation, Mermaid diagrams
+
+---
+
+*Open to conversations about data engineering, applied AI and intelligent automation — especially where they meet real business problems.*
