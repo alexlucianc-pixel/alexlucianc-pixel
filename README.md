@@ -1,3 +1,5 @@
+![Alexandru Lucian Cretu Zenovei — Data Engineer | Applied AI | Intelligent Automation](banner.png)
+
 # Hi, I'm Alex 👋
 
 ### Data Engineer | Applied AI | Intelligent Automation
@@ -6,7 +8,7 @@
 
 I build data systems and applied-AI products that turn messy, manual processes into reliable automated workflows — with people in the loop where judgment matters.
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Applied AI](https://img.shields.io/badge/Applied_AI-7C3AED) ![Automation](https://img.shields.io/badge/Intelligent_Automation-0EA5E9) ![Madrid](https://img.shields.io/badge/Madrid-Spain-16A34A)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Data Engineering](https://img.shields.io/badge/Data_Engineering-0F766E) ![Applied AI](https://img.shields.io/badge/Applied_AI-7C3AED) ![AI Agents](https://img.shields.io/badge/AI_Agents-9333EA) ![Automation](https://img.shields.io/badge/Automation-0EA5E9) ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white) ![Human-in-the-loop](https://img.shields.io/badge/Human--in--the--loop-16A34A)
 
 ## What I work on
 
@@ -21,7 +23,7 @@ I build data systems and applied-AI products that turn messy, manual processes i
 
 A production service that helps Spanish SMEs find and apply for public grants: it monitors official calls, matches requirements against each company's profile, prepares the application memory with AI and human review, and tracks deadlines and official requests. Success-only pricing: 10% of the grant awarded.
 
-- 🌐 Website: [SubvenciónYa](https://muse.ai/s/pagina-web-de-servicios-xvz7sixnxrxkwxqxh/VvL2FDv_ZmhTF0cwkBT9eq_2Crgc4sITWZsCcZM73xE)
+- 🌐 Website: [SubvenciónYa](https://subvencionya.pages.dev/)
 - 📸 Instagram: [@subvencionya](https://www.instagram.com/subvencionya/)
 - 🏗️ Architecture: [ARQUITECTURA.md](https://github.com/alexlucianc-pixel/subvencionya-ia/blob/main/ARQUITECTURA.md) · 🎬 Technical demo: [DEMO.md](https://github.com/alexlucianc-pixel/subvencionya-ia/blob/main/DEMO.md)
 
